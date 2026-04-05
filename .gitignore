@@ -1,0 +1,20 @@
+# Next.js and System files
+node_modules/
+.next/
+out/
+build/
+.DS_Store
+*.local
+
+# Environment Secrets (CRITICAL)
+.env
+.env*.local
+.env.local
+groq_api_key
+supabasePassword
+
+# v0 runtime files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+node_modules
